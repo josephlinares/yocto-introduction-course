@@ -1,0 +1,2 @@
+root@imx95-19x19-lpddr5-frdm-pro:~# ./hello 
+Hello from a shared library!
